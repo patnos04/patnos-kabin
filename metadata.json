@@ -1,0 +1,7 @@
+{
+  "name": "Patnos Sağlık Kabini",
+  "description": "İzmir Patnoslular Derneği tarafından sunulan, yapay zeka destekli nabız ve tansiyon tahmin uygulaması.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}

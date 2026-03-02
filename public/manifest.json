@@ -1,0 +1,18 @@
+{
+  "name": "Patnos Sağlık Kabini",
+  "short_name": "Patnos Sağlık",
+  "description": "Yapay zeka destekli nabız ve tansiyon tahmin uygulaması.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#020617",
+  "theme_color": "#020617",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "https://static.wixstatic.com/media/7e2174_e346f4bea4f944668f0f56c0561cd1c4~mv2.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
